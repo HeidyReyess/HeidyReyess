@@ -23,7 +23,7 @@ Desarrollo aplicaciones web completas, desde la base de datos hasta la interfaz,
 ## 🛠️ Tecnologías
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,php,laravel,python,django,mysql,mongodb,git,github,vercel,figma&perline=8" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,php,laravel,python,django,cs,mysql,mongodb,git,github,vercel,figma&perline=9" />
 </p>
 
 ## 🚀 Proyectos destacados
